@@ -1,0 +1,19 @@
+# Secrets - never commit
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Uploaded/generated media at runtime
+app/static/uploads/*
+!app/static/uploads/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large raw video dataset (not needed to run the app; keep locally if you have it)
+data/raw_videos/

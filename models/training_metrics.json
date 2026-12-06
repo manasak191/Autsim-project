@@ -1,0 +1,14 @@
+{
+  "grouped_kfold_splits": 5,
+  "fold_accuracies": [
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0
+  ],
+  "mean_cv_accuracy": 100.0,
+  "num_source_videos": 17,
+  "num_frames": 235,
+  "note": "Evaluated with GroupKFold so frames from one video never appear in both train and val."
+}
